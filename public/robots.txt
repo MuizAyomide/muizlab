@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muizlab-464b4.web.app/sitemap.xml
