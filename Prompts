@@ -1,0 +1,54 @@
+Build a clean, production-grade web app for my frontend development business: [YOUR BUSINESS NAME].
+
+### Context & Goal
+- Who I help: [e.g., seed-stage startups, SaaS teams, agencies]
+- What I do: [e.g., React/Next.js apps, design systems, UI performance audits]
+- Primary action for visitors: [e.g., book a 20-minute intro call, request a project estimate]
+- Tech stack: [e.g., React, TypeScript, Tailwind CSS]
+
+### Strict Anti-"AI Slop" Rules (Do Not Break)
+1. **No gradients or glowing orbs:** Do not use purple-to-blue gradients, gradient text, glowing radial blobs, mesh backgrounds, or glassmorphism cards. Use flat, solid surfaces with crisp borders or subtle spacing.
+2. **No default AI layout clichés:** Do not default to a 3-card feature row with icons on top, bento grids stuffed with filler widgets, fake testimonials, or terminal windows unless I explicitly ask for one.
+3. **No tired AI typography or emojis:** Do not use Inter or Space Grotesk. Pick intentional pairing fonts (e.g., Plus Jakarta Sans or IBM Plex Sans for UI, JetBrains Mono for code/metadata). Do not use emojis anywhere in UI, headings, or buttons.
+4. **No inflated "AI copy":** Write like a real, practical engineer—short, clear sentences with zero hype. Never use words or phrases like "delve," "tapestry," "cutting-edge," "next-gen," "elevate," "unlock," "game-changer," "seamless," or "in today's fast-paced digital world." Avoid em dashes (`—`) for dramatic effect and avoid "It's not X, it's Y" contrast clichés.
+5. **Real content over filler:** Use realistic project examples, concrete metrics/tradeoffs, and straightforward headings. Keep placeholders minimal and clearly labeled `[TODO: ...]`.
+
+### Visual Direction
+- Palette: [e.g., Warm off-white background `#F7F6F2`, near-black ink `#141413`, muted stone borders `#E2E0D8`, single accent `#1D4ED8`]. Keep 85%+ of the page neutral.
+- Layout rhythm: Generous whitespace, clear typographic hierarchy, scannable sections, and responsive mobile-first structure.
+
+### Deliverable
+Start by proposing a concise site structure and section plan for approval before writing full code—or, if I say "build now," output clean, modular code with no extra fluff before or after.
+
+
+Design and build a modern, high-converting portfolio and agency website for "MuizLab," a custom web application studio founded by Akinrinola Muiz Ayomide.
+
+TARGET AUDIENCE & TONE:
+- Audience: Startup founders (looking for fast MVPs and scalable web apps) and local business owners (looking for reliable, trustworthy digital tools and workflow automation).
+- Vibe: High-contrast "Precision Lab" aesthetic—cutting-edge, technical, trustworthy, and approachable without overwhelming jargon.
+
+COLOR PALETTE:
+- Primary Dark Background: Deep Obsidian (#0B0F19) — use for the main dark-mode canvas and hero background.
+- Secondary Surface: Slate Surface (#161E31) — use for bento cards, containers, and subtle 1px borders.
+- Light Mode / Contrast Sections: Crisp Cloud (#F8FAFC) — use for high-readability sections or light-mode toggle.
+- Primary Accent: Electric Cobalt (#3B82F6) — use for primary CTA buttons ("Book a Free Call"), active links, and the "Lab" portion of the wordmark.
+- Secondary Highlight: Mint Signal (#10B981) — use sparingly for live availability badges (e.g., "● Available for New Projects") and key metrics.
+
+TYPOGRAPHY (Google Fonts):
+- Headings: 'Plus Jakarta Sans' (Bold/SemiBold, tight tracking) for hero titles and section headers.
+- Body Copy: 'Inter' (Regular/Medium) for clean, effortless readability.
+- Technical Tags & Labels: 'JetBrains Mono' (Uppercase, small tracking) for subtle eyebrow tags above headings (e.g., "// CUSTOM WEB APPS", "// MVP DEVELOPMENT").
+
+VISUAL STYLE & UI COMPONENTS:
+- Logo: Geometric "M" monogram incorporating subtle code brackets (< >) paired with the wordmark "MuizLab" ("Muiz" in white, "Lab" in Electric Cobalt #3B82F6).
+- Hero Background: Deep Obsidian (#0B0F19) with a faint, subtle 1px engineering grid line overlay fading toward the edges.
+- Layout Structure: Use clean Bento-Box grids with 12px–16px border radius cards, Slate Surface (#161E31) fills, and thin 1px borders instead of heavy drop shadows.
+- Showcase Mockups: Frame web app case studies inside sleek, minimalist browser window mockups rather than stock photography.
+
+KEY PAGE SECTIONS TO INCLUDE:
+1. Sticky Navbar: MuizLab logo on the left, links (Work, Services, Process, About) in the center, and an Electric Cobalt "Book a Call" button on the right.
+2. Hero Section: Live Mint Signal availability badge, bold headline ("Modern web applications, built from idea to launch"), clear subheadline speaking to both startups and local businesses, dual CTAs ("Start a Project" + "View Work"), and a clean UI browser preview.
+3. Services Bento Grid: 3–4 cards covering MVP Development for Startups, Custom Web Apps & Portals for Local Businesses, Workflow Automation, and UI/UX Engineering.
+4. Selected Work / Case Studies: 2–3 browser-framed project cards with problem, solution, tech stack tags in JetBrains Mono, and measurable results.
+5. Process Section: Simple 3-step roadmap (01. Discovery & Scope, 02. Build & Weekly Demos, 03. Launch & Support).
+6. Founder & CTA Footer: Short note from founder Akinrinola Muiz Ayomide, final booking CTA, and clean contact links.
