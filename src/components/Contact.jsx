@@ -65,6 +65,49 @@ export default function Contact() {
     } finally {
       setLoading(false);
     }
+
+    setLoading(true);
+
+try {
+  // First: save the enquiry to Firestore
+  await submitContactForm(values);
+
+  // Second: send an email notification
+  try {
+    await sendEnquiryNotification(values);
+
+    toast.success(
+      "Your enquiry has been sent successfully!"
+    );
+  } catch (emailError) {
+    console.error("Email notification failed:", emailError);
+
+    toast.warning(
+      "Your enquiry was saved, but email notification failed. We'll still receive your enquiry."
+    );
+  }
+
+  // Clear the form because Firestore has saved the enquiry
+  setValues({
+    name: "",
+    email: "",
+    service: "",
+    budget: "",
+    message: "",
+  });
+
+  setErrors({});
+
+} catch (error) {
+  console.error("Contact submission failed:", error);
+
+  toast.error(
+    "We couldn't save your enquiry. Please try again."
+  );
+
+} finally {
+  setLoading(false);
+}
   };
 
   const handleWhatsApp = () => {
